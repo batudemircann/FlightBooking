@@ -8,5 +8,6 @@ namespace FlightBooking.Dtos.PassangerDtos
         public DateTime BirthDate { get; set; }
         public string Gender { get; set; }
         public string PassengerType { get; set; }
+        public string PnrNumber { get; set; }
     }
 }
