@@ -1,4 +1,5 @@
 ﻿using FlightBooking.Dtos.FlightDtos;
+using FlightBooking.Dtos.PassangerDtos;
 
 namespace FlightBooking.Services.FlightServices
 {
@@ -9,6 +10,9 @@ namespace FlightBooking.Services.FlightServices
         Task CreateFlightAsync(CreateFlightDto createFlightDto);
         Task UpdateFlightAsync(UpdateFlightDto updateFlightDto);    
         Task DeleteFlightAsync(string id);
-        Task<string?> GetAllFlightsAsync();
+
+        Task<List<PassengerListItemDto>> GetFlightDetailWithPassengers(string id);
+
+
     }
 }
